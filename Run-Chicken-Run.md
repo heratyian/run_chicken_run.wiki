@@ -60,6 +60,11 @@ The level is an endless road. Food, Boosts, and Enemies/Blocks are generated as 
 * Add social network feature
 * Add advertising
 * Add Game Center integration
+* Refine endless level generation (enemies, food, boost, etc.)
+* Refine difficulty
 
 ### Week 5 (February 2016)
-
+* Write App Store description
+* Determine what polish is necessary before release
+* Integrate Mixpanel Analytics
+* Screenshots
