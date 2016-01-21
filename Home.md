@@ -8,12 +8,12 @@ The game is a top down scrolling mobile game.  The world contains the chicken (p
 ### Controls
 The game uses accelerometer data to control X-position on screen and touch data to control Y-position and egg laying.
 ### Scenes
-Main Menu
-Gameplay
-Game Over
+*Main Menu
+*Gameplay
+*Game Over
 ### Classes/CCBs.
-Entity
+*Entity
 
-World Object
+*World Object
 
 ## MVP Milestones
