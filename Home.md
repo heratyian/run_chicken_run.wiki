@@ -22,11 +22,14 @@ The game is a top down scrolling mobile game.  The world contains the chicken (p
 * Game Over
 
 ### Classes/CCBs.
-* Entity
-    * Chicken
-* World Object
-    * Food
-    * Boost
-    * Enemy (Car, Blocks, ...)
+* Scenes 
+    * Gameplay
+* Nodes/Sprites
+    * Entity
+        * Chicken
+    * World Object
+        * Food
+        * Boost
+        * Enemy (Car, Blocks, ...)
 
 ## MVP Milestones
