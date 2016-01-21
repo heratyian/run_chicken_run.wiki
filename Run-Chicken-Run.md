@@ -51,10 +51,15 @@ The level is an endless road. Food, Boosts, and Enemies/Blocks are generated as 
 * Create Scene Transitions and Animations
     * Road continues moving before and after gameplay
 * Tweak GameState within Gameplay class
-* Add social network feature
 * Add high score
 * Rotate Chicken with tilt
 * Add bar to track egg laying progress
+* Display randomly generate joke answer at Game Over
 
 ### Week 4 (January 2016)
+* Add social network feature
+* Add advertising
+* Add Game Center integration
+
+### Week 5 (February 2016)
 
