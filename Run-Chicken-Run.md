@@ -34,12 +34,27 @@ The level is an endless road. Food, Boosts, and Enemies/Blocks are generated as 
         * Enemy (Car, Blocks, ...)
 
 ## MVP Milestones
+
 ### Week 1 (January 2016)
 * Implement Top Down Side Scroller Physics
     * Endless scrolling
 * Implement Player Controls
-    * Accelerometer X movement
+    * Accelerometer X-Position movement
+
 ### Week 2 (January 2016)
+* Add Food, Boost, and Enemy/Block Sprites
+* Implement Lay Egg functionality
+* Tweak game difficulty/physics
+* Implement HUD
 
 ### Week 3 (January 2016)
+* Create Scene Transitions and Animations
+    * Road continues moving before and after gameplay
+* Tweak GameState within Gameplay class
+* Add social network feature
+* Add high score
+* Rotate Chicken with tilt
+* Add bar to track egg laying progress
+
 ### Week 4 (January 2016)
+
