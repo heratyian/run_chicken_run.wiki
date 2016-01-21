@@ -7,6 +7,7 @@ A chicken is crossing a busy road. Lay eggs for points while staying on the road
 The game is a top down scrolling mobile game.  The world contains the chicken (player), enemies, food, and boost power ups. The chicken must keep up with camera by getting food and power ups. Laying eggs stops the chicken, but is needed for points.
 
 ## Level Design
+The level is an endless road. Food, Boosts, and Enemies/Blocks are generated as the chicken walks. The level is a play on "Why Did the Chicken Cross the Road?" jokes. The Game Over scene presents the user with a score, high score, and randomly generated answer to the joke. 
 
 ## Technical
 
