@@ -34,3 +34,12 @@ The level is an endless road. Food, Boosts, and Enemies/Blocks are generated as 
         * Enemy (Car, Blocks, ...)
 
 ## MVP Milestones
+### Week 1 (January 2016)
+* Implement Top Down Side Scroller Physics
+    * Endless scrolling
+* Implement Player Controls
+    * Accelerometer X movement
+### Week 2 (January 2016)
+
+### Week 3 (January 2016)
+### Week 4 (January 2016)
